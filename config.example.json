@@ -1,0 +1,14 @@
+{
+  "mediaPaths": [
+    "C:\\Media\\Movies",
+    "C:\\Media\\Series"
+  ],
+  "port": 5000,
+  "tmdbApiKey": "YOUR_TMDB_API_KEY_HERE",
+  "subsourceApiKey": "YOUR_SUBSOURCE_API_KEY_HERE",
+  "compressionLevel": "high",
+  "adminPassword": "admin",
+  "useHardwareAcceleration": true,
+  "mediaPath": "C:\\Media\\Movies",
+  "convertedPath": "C:\\Media\\Converted"
+}
